@@ -1,0 +1,5 @@
+# Mengabaikan file log, cache, dan biner database lokal yang berat
+*.log
+*.cache
+node_modules/
+.venv/
